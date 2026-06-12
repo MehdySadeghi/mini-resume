@@ -10,6 +10,18 @@ Whether you're building your online presence, sharing your resume with recruiter
 
 ---
 
+## 📸 Preview
+
+### Header Section
+
+```md
+![mini-resume](./screenshots/mini-resume.png)
+```
+
+```
+
+---
+
 
 ## ✨ Features
 
