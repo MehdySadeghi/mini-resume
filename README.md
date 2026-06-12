@@ -6,7 +6,7 @@ Whether you're building your online presence, sharing your resume with recruiter
 
 ## 🚀 Live Demo
 
-**Try it here:** mehdy-mini-resume.netlify.app
+**Try it here:** https://mehdy-mini-resume.netlify.app
 
 ---
 
